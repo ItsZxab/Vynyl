@@ -1,1 +1,1 @@
-Vynyl
+Vyny
